@@ -93,7 +93,7 @@ const DELIVERY = [
 
 const WHATSAPP_NUMBER = "2250706353917";
 const CALL_NUMBER = "+2250707879292";
-const SITE_URL = "https://americansbeautycenter.ci/";
+const SITE_URL = "https://havenixcicatalogue.github.io/americans-beauty-center/";
 
 const fmt = (n) => n.toLocaleString("fr-FR").replace(/,/g,"\u202f") + " FCFA";
 const BADGE_LABEL = { new:"Nouveau", best:"Meilleure vente" };
