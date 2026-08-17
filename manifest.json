@@ -1,0 +1,32 @@
+{
+  "name": "American's Beauty Center",
+  "short_name": "ABC Beauty",
+  "description": "Cosmétiques américains authentiques en Côte d'Ivoire — vente en gros & détail.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#DEE3E6",
+  "theme_color": "#CD1E33",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "icons/logo-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/logo-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

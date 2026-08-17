@@ -1,0 +1,96 @@
+AMERICAN'S BEAUTY CENTER — GUIDE DES IMAGES
+=============================================
+
+Le site est prêt à fonctionner tel quel avec des visuels de remplacement
+(fond rouge/gris avec le nom du produit). Pour afficher VOS vraies photos,
+il suffit de remplacer les fichiers ci-dessous en gardant EXACTEMENT le
+même nom et le même dossier. Aucune autre manipulation n'est nécessaire :
+le site les affichera automatiquement partout (accueil, vedettes, fiche
+produit, panier, etc.).
+
+--------------------------------------------------
+1) LOGO
+--------------------------------------------------
+assets/logo.png
+   → Votre logo carré (fond transparent de préférence), min. 512x512 px.
+
+--------------------------------------------------
+2) LES 5 AFFICHES DE LA PAGE D'ACCUEIL (bandeau du haut)
+--------------------------------------------------
+assets/hero/affiche-1.jpg
+assets/hero/affiche-2.jpg
+assets/hero/affiche-3.jpg
+assets/hero/affiche-4.jpg
+assets/hero/affiche-5.jpg
+   → Vos 5 visuels promotionnels (format portrait conseillé, ex. 1080x1440 px).
+   → Elles défilent dans cet ordre (1 → 5) sur la page d'accueil.
+
+--------------------------------------------------
+3) LES 10 PRODUITS (photos carrées, ex. 900x900 px)
+--------------------------------------------------
+assets/products/mekeko-gamme-originale.jpg
+   → Mekeko — Gamme Originale (61 500 F)
+
+assets/products/glycemie-eclaircissant-carotte.jpg
+   → Glycémie Éclaircissant — Concentré de Carotte (18 000 F)
+
+assets/products/derma-gamme-anti-age.jpg
+   → Derma — Gamme Anti-âge (55 000 F)
+
+assets/products/youtheory-collagene-verisol.jpg
+   → Youtheory — Rajeunir Vite / Collagène Verisol (30 000 F)
+
+assets/products/kirkland-vitamine-c-rose-hips.jpg
+   → Kirkland — Vitamine C + Rose Hips Complex (25 000 F)
+
+assets/products/garnier-eau-micellaire-salicylique.jpg
+   → Garnier — Eau Micellaire Acide Salicylique (10 000 F)
+
+assets/products/advanced-clinicals-gels-nettoyants.jpg
+   → Advanced Clinicals — Gels Nettoyants Visage (18 000 F)
+
+assets/products/cerave-creme-visage-nuit.jpg
+   → CeraVe — Crème Visage Nuit (15 000 F)
+
+assets/products/eucerin-laits-cremes-corps.jpg
+   → Eucerin — Laits & Crèmes Corps (18 000 F)
+
+assets/products/magneta-womens.jpg
+   → Magneta Women's (35 000 F)
+
+--------------------------------------------------
+COMMENT FAIRE (en pratique)
+--------------------------------------------------
+1. Préparez votre photo (idéalement carrée pour les produits, portrait
+   pour les affiches).
+2. Renommez-la EXACTEMENT comme indiqué ci-dessus (respectez les tirets,
+   les minuscules, et l'extension .jpg).
+3. Glissez-la dans le bon dossier (assets/, assets/hero/ ou
+   assets/products/) à la place du fichier de remplacement.
+4. Republiez le site — l'image apparaît automatiquement partout.
+
+Astuce : si votre photo est en .png ou .webp, vous pouvez soit la
+convertir en .jpg, soit ouvrir le fichier script.js et changer
+l'extension ".jpg" en ".png"/".webp" à la ligne correspondante du produit
+concerné (recherchez "img:" dans le fichier).
+
+--------------------------------------------------
+CATÉGORIES DU SITE
+--------------------------------------------------
+Soins du visage
+   • Éclaircissants / Teint : Mekeko, Glycémie Carotte
+   • Anti-âge / Rides / Peau terne : Derma, Youtheory, Kirkland
+   • Nettoyants / Boutons & sébum : Garnier, Advanced Clinicals, CeraVe
+Soins du corps
+   • Hydratation intense & éclat : Eucerin
+Bien-être féminin
+   • Intimité & confort : Magneta Women's
+
+--------------------------------------------------
+AUTRES RÉGLAGES RAPIDES DANS script.js
+--------------------------------------------------
+- HOURS (horaires d'ouverture) : modifiez les jours/heures en haut du
+  bloc "HORAIRES D'OUVERTURE".
+- FEATURED_IDS : liste des produits mis en "vedette" sur l'accueil.
+- badge:"new" / badge:"best" sur un produit : ajoute l'étiquette
+  Nouveau / Meilleure vente sur sa carte.
